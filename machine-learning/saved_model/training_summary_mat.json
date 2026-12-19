@@ -1,0 +1,78 @@
+{
+  "regression_early": {
+    "best_model": "random_forest",
+    "cv_results": {
+      "linear_regression": {
+        "cv_mean": 4.607,
+        "cv_std": 0.3271
+      },
+      "decision_tree": {
+        "cv_mean": 4.619,
+        "cv_std": 0.4095
+      },
+      "random_forest": {
+        "cv_mean": 3.9412,
+        "cv_std": 0.2997
+      }
+    }
+  },
+  "regression_late": {
+    "best_model": "random_forest",
+    "cv_results": {
+      "linear_regression": {
+        "cv_mean": 1.9869,
+        "cv_std": 0.3611
+      },
+      "decision_tree": {
+        "cv_mean": 1.9029,
+        "cv_std": 0.586
+      },
+      "random_forest": {
+        "cv_mean": 1.491,
+        "cv_std": 0.4265
+      }
+    }
+  },
+  "classification_early": {
+    "best_model": "logistic_regression",
+    "cv_results": {
+      "logistic_regression": {
+        "cv_mean": 0.478,
+        "cv_std": 0.0438
+      },
+      "decision_tree": {
+        "cv_mean": 0.3864,
+        "cv_std": 0.0658
+      },
+      "random_forest": {
+        "cv_mean": 0.4735,
+        "cv_std": 0.0822
+      },
+      "knn": {
+        "cv_mean": 0.3323,
+        "cv_std": 0.0527
+      }
+    }
+  },
+  "classification_late": {
+    "best_model": "random_forest",
+    "cv_results": {
+      "logistic_regression": {
+        "cv_mean": 0.8737,
+        "cv_std": 0.055
+      },
+      "decision_tree": {
+        "cv_mean": 0.8167,
+        "cv_std": 0.0292
+      },
+      "random_forest": {
+        "cv_mean": 0.8783,
+        "cv_std": 0.0386
+      },
+      "knn": {
+        "cv_mean": 0.656,
+        "cv_std": 0.0925
+      }
+    }
+  }
+}

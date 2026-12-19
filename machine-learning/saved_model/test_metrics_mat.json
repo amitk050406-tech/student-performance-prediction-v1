@@ -1,0 +1,26 @@
+{
+  "regression_early": {
+    "MAE": 3.0685,
+    "MSE": 14.6662,
+    "RMSE": 3.8296,
+    "R2": 0.2848
+  },
+  "regression_late": {
+    "MAE": 1.2001,
+    "MSE": 4.092,
+    "RMSE": 2.0229,
+    "R2": 0.8004
+  },
+  "classification_early": {
+    "Accuracy": 0.6962,
+    "Precision": 0.5294,
+    "Recall": 0.6923,
+    "F1": 0.6
+  },
+  "classification_late": {
+    "Accuracy": 0.9114,
+    "Precision": 0.8519,
+    "Recall": 0.8846,
+    "F1": 0.8679
+  }
+}
